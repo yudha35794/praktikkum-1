@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Layout HTML5</title>
+<style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; padding: 10px; max-width: 900px; margin: auto; }
+    header { background: yellow; padding: 10px; display: flex; align-items: center; gap: 12px; }
+    header img { height: 50px; }
+    header h1 { margin: 0; font-size: 1.6rem; }
+    nav { background: chartreuse; padding: 8px; margin: 8px 0; }
+    nav a { margin-right: 16px; color: #000; text-decoration: none; font-weight: bold; }
+    .wrap { display: flex; gap: 10px; }
+    article { flex: 3; background: #fdc15b; padding: 10px; }
+    section { background: #ffd978; border: 1px solid #a87b1a; padding: 10px; margin-bottom: 10px; }
+    aside { flex: 1; background: #1ad1bd; padding: 10px; }
+    aside img { width: 100%; margin-bottom: 8px; }
+    footer { background: yellow; padding: 8px; margin-top: 8px; text-align: center; }
+    @media (max-width: 600px) { .wrap { flex-direction: column; } }
+</style>
+</head>
+<body>
+<header>
+    <img src="img/logo.png" alt="Logo">
+    <h1>Nama Web Saya</h1>
+</header>
+<nav>
+    <a href="#">Beranda</a>
+    <a href="#">Artikel</a>
+    <a href="profile.html">Profile</a>
+    <a href="#">Kontak</a>
+</nav>
+<div class="wrap">
+    <article>
+        <h2>Artikel</h2>
+        <section><h3>Section 1</h3><p>Isi section pertama.</p></section>
+        <section><h3>Section 2</h3><p>Isi section kedua.</p></section>
+        <section><h3>Section 3</h3><p>Isi section ketiga.</p></section>
+    </article>
+    <aside>
+        <h3>Galeri</h3>
+        <img src="img/foto1.jpg" alt="Foto 1">
+        <img src="img/foto2.jpg" alt="Foto 2">
+    </aside>
+</div>
+<footer>&copy; 2026 Syamindera W.D</footer>
+</body>
+</html>

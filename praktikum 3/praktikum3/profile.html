@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profile - Syamindera W.D</title>
+<style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; max-width: 900px; margin: auto; padding: 15px; line-height: 1.5; }
+    .top { display: flex; gap: 20px; border-bottom: 1px solid #ccc; padding-bottom: 15px; }
+    .foto img { width: 200px; height: 240px; object-fit: cover; border: 3px solid #444; }
+    .bio { flex: 1; }
+    .bio h1 { margin: 0 0 8px; }
+    .bio table td { padding: 2px 10px 2px 0; vertical-align: top; }
+    .kategori { width: 160px; text-align: right; }
+    .kategori h3 { text-decoration: underline; margin-top: 0; }
+    .kategori ul { list-style: none; padding: 0; margin: 0; }
+    .deskripsi { margin: 20px 0; text-align: justify; }
+    .media { display: flex; gap: 15px; flex-wrap: wrap; }
+    .media > div { border: 2px solid #444; padding: 8px; }
+    .video video { width: 300px; max-width: 100%; }
+    .koleksi { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; width: 260px; }
+    .koleksi img { width: 100%; height: 100px; object-fit: cover; }
+    .lampiran { min-width: 200px; }
+    @media (max-width: 650px) { .top { flex-direction: column; } .kategori { text-align: left; width: auto; } }
+</style>
+</head>
+<body>
+<header class="top">
+    <div class="foto"><img src="img/foto-diri.jpg" alt="Foto diri"></div>
+    <div class="bio">
+        <h1>Syamindera W.D</h1>
+        <table>
+            <tr><td>Nama</td><td>: Syamindera W.D</td></tr>
+            <tr><td>NIM</td><td>: (isi NIM)</td></tr>
+            <tr><td>Program Studi</td><td>: Teknik Informatika</td></tr>
+            <tr><td>Kampus</td><td>: STT-NF</td></tr>
+            <tr><td>Email</td><td>: <a href="mailto:email@contoh.com">email@contoh.com</a></td></tr>
+            <tr><td>Telepon</td><td>: (isi nomor)</td></tr>
+            <tr><td>Alamat</td><td>: (isi alamat)</td></tr>
+        </table>
+    </div>
+    <nav class="kategori">
+        <h3>Kategori</h3>
+        <ul><li>HTML5</li><li>CSS</li><li>JavaScript</li><li>UI/UX</li></ul>
+    </nav>
+</header>
+
+<main>
+    <article class="deskripsi">
+        <p>Paragraf 1: perkenalkan diri, asal, dan status sebagai mahasiswa Teknik Informatika. (Ganti dengan deskripsi dirimu.)</p>
+        <p>Paragraf 2: ceritakan minat, kemampuan, dan tujuanmu, misalnya pengembangan web dan desain antarmuka. (Ganti dengan deskripsi dirimu.)</p>
+    </article>
+
+    <div class="media">
+        <div class="video">
+            <video controls><source src="video/profil.mp4" type="video/mp4">Browser tidak mendukung video.</video>
+        </div>
+        <div class="koleksi">
+            <img src="img/foto1.jpg" alt="Foto 1"><img src="img/foto2.jpg" alt="Foto 2">
+            <img src="img/foto3.jpg" alt="Foto 3"><img src="img/foto4.jpg" alt="Foto 4">
+        </div>
+        <aside class="lampiran">
+            <h4>Attachments</h4>
+            <ul>
+                <li><a href="files/CV.pdf" download>Download CV (PDF)</a></li>
+            </ul>
+        </aside>
+    </div>
+</main>
+</body>
+</html>
